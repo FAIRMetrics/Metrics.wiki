@@ -1,4 +1,4 @@
-# FAIR Maturity Testing
+# FAIR Maturity Testing ![](https://avatars3.githubusercontent.com/u/33747174?s=400&u=8db0d331df1aacd842bd888b1e624ecf89225eb5&v=4) 
 
 Quick reference links:
 
