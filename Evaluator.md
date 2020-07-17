@@ -17,6 +17,6 @@ The full API of the evaluator is described on its [GitHub page](https://github.c
 
 ## Public Deployment
 
-There is a [publicly accessible deployment](https://w3id.org/AmIFAIR) of the FAIR Evaluator hosted by the [Dumontier Lab](https://www.maastrichtuniversity.nl/michel.dumontier) at the University of Maastricht [Institute of Data Science](https://www.maastrichtuniversity.nl/research/institute-data-science), with a Front-end in React, designed by [Dominique Batista](https://eng.ox.ac.uk/people/dominique-batista/), and served by [FAIRsharing](https://fairsharing.org/) that gives easy access to all functionality.
+There is a [publicly accessible deployment](https://w3id.org/AmIFAIR) of the FAIR Evaluator hosted by the [Dumontier Lab](https://www.maastrichtuniversity.nl/michel.dumontier) at the University of Maastricht [Institute of Data Science](https://www.maastrichtuniversity.nl/research/institute-data-science), with a [Front-end in angularJS](https://github.com/FAIRsharing/FAIR-Evaluator-FrontEnd), designed by [Dominique Batista](https://eng.ox.ac.uk/people/dominique-batista/), and served by [FAIRsharing](https://fairsharing.org/) that gives easy access to all functionality.
 
 A commercial fork of The Evaluator is available from [FAIR Data Systems](http://fairdata.systems/), Madrid, Spain.
