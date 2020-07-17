@@ -2,7 +2,7 @@
 
 Quick reference links:
 
-* [[Generation 1 Metrics|Gen1Metrics]]
+* [[Generation 1 Metrics|Generation 1 Metrics]]
 * [[Generation 2 Maturity Indicators|Gen2MIs]]
 * [[FAIR Evaluator|Evaluator]]
 * [[How do I create a new Maturity Indicator?|CreateMI]]
