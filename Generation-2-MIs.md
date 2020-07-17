@@ -10,10 +10,16 @@ We then coded tests - at least one test per MI - resulting in a total of 22 test
 
 ## Test Interface Definitions
 
-Generation 2 MI Tests are web interfaces that respond to an HTTP GET call with a openAPI-compliant YAML descriptor of their interface (for example, the [YAML interface definition for gen2_unique_identifier](https://w3id.org/FAIR_Tests/tests/gen2_unique_identifier)), and respond to a POST of a simple piece of JSON:
+Generation 2 MI Tests are web interfaces that respond to an HTTP GET call with a openAPI-compliant YAML descriptor of their interface (for example, the [YAML interface definition for gen2_unique_identifier](https://w3id.org/FAIR_Tests/tests/gen2_unique_identifier)).
+
+## Executing a Test
+
+To execute a test, you HTTP POST a simple piece of JSON:
 
  `{"subject": "%GUID"}`
 
-by executing the test.  Test results are returned in JSON.
+to the URL of the test (e.g [https://w3id.org/FAIR_Tests/tests/gen2_unique_identifier](https://w3id.org/FAIR_Tests/tests/gen2_unique_identifier).  
 
-A detailed description of these behaviours, and **how to create a new MI test**, is available on the main [Maturity Indicator's Site](https://github.com/FAIRMetrics/Metrics/tree/master/MaturityIndicators)
+Test results are returned in JSON.
+
+A detailed description of test interactions, and **how to create a new MI test**, is available on the main [Maturity Indicator's Site](https://github.com/FAIRMetrics/Metrics/tree/master/MaturityIndicators)
