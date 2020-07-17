@@ -7,7 +7,7 @@ Quick reference links:
 * [[FAIR Evaluator|Evaluator]]
 * [How do I create a new Maturity Indicator?](https://github.com/FAIRMetrics/Metrics/tree/master/MaturityIndicators)
 * [[How do I run a FAIR Evaluation?|RunEvaluation]]
-* [FAIR Maturity Mailing List](fairmetrics@googlegroups.com)
+* [FAIR Maturity Mailing List](https://groups.google.com/g/fairmetrics)
 
 ## Philosophy of FAIR testing
 
