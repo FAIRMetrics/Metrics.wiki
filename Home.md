@@ -5,7 +5,7 @@ Quick reference links:
 * [[Generation 1 Metrics|Generation 1 Metrics]]
 * [[Generation 2 Maturity Indicators|Generation 2 MIs]]
 * [[FAIR Evaluator|Evaluator]]
-* [[How do I create a new Maturity Indicator?|CreateMI]]
+* [How do I create a new Maturity Indicator?](https://github.com/FAIRMetrics/Metrics/tree/master/MaturityIndicators)
 * [[How do I run a FAIR Evaluation?|RunEvaluation]]
 * [FAIR Maturity Mailing List](fairmetrics@googlegroups.com)
 
