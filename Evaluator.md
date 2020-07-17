@@ -6,7 +6,7 @@ The FAIR Evaluator is a Ruby on Rails application that acts as:
 2) an editor for "Collections" of tests, that make-up the workflow of a full Evaluation
 3) The workflow orchestration engine itself that executes all tests in a Collection.
 
-The Evaluator interface is published as an openAPI version 3 document, and can be retrieved by calling the base URL of the Evaluator deployment, followed by /interface.  [This is the interface for the publicly-accessible Evaluator](https://w3id.org/FAIR_Evaluator/interface)
+The Evaluator interface is published as an [openAPI/Swagger v3](https://swagger.io/specification/) document, and can be retrieved by calling the base URL of the Evaluator deployment, followed by /interface.  [This is the interface for the publicly-accessible Evaluator](https://w3id.org/FAIR_Evaluator/interface).  The interface is also registered in the [smartAPI Registry](https://smart-api.info/registry) for easy exploration.
 
 The full API of the evaluator is described on its [GitHub page](https://github.com/FAIRMetrics/Metrics/tree/master/MetricsEvaluatorCode/Ruby/fairmetrics), together with runnable code examples.
 
