@@ -18,7 +18,7 @@ To execute a test, you HTTP POST a simple piece of JSON:
 
  `{"subject": "%GUID"}`   (where %GUID is the identifier you wish to test, e.g. the DOI '10.1038/ni.3873')
 
-to the URL of the test (e.g [https://w3id.org/FAIR_Tests/tests/gen2_unique_identifier](https://w3id.org/FAIR_Tests/tests/gen2_unique_identifier).  
+to the URL of the test (e.g [https://w3id.org/FAIR_Tests/tests/gen2_unique_identifier](https://w3id.org/FAIR_Tests/tests/gen2_unique_identifier)).  
 
 Test results are returned in JSON.
 
